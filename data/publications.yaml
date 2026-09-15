@@ -5,12 +5,35 @@
 # so the name is highlighted in the byline.
 # =============================================================
 
+- title: "GRAFT: Grafted Reference Audio for Fine-grained Pronunciation in Zero-shot Text-to-Speech"
+  year: 2026
+  venue: "IEEE SLT"
+  authors: "A. Asonitis, F. Verdini, A. Farhadipour, V. Avijeet, P.-E. Honnet, M. Razavi, <strong>J. P. Zuluaga</strong>."
+  summary: "Per-word pronunciation control for codec-LM TTS from a short spoken hint of the word, fixing rare names, loanwords, and technical terms in any target voice."
+  arxiv: "https://arxiv.org/abs/2607.02633"
+  featured: true
+
+- title: "The Limits of Reference-Free Speech Quality Metrics as Evaluators and Rewards on Modern Text-to-Speech"
+  year: 2026
+  venue: "IEEE SLT"
+  authors: "A. Asonitis, <strong>J. P. Zuluaga</strong>, F. Verdini, A. Farhadipour, M. Razavi, P.-E. Honnet, V. Avijeet."
+  summary: "UTMOS, DNSMOS and SCOREQ break down on modern defect-free TTS and invite reward hacking; a calibrated composite of metrics is a stronger evaluator and reward."
+  arxiv: "https://arxiv.org/abs/2609.13150"
+  featured: true
+
+- title: "Controlling Speaking Rate in Autoregressive TTS via Activation Steering"
+  year: 2026
+  venue: "IEEE SLT"
+  authors: "F. Verdini, A. Asonitis, A. Farhadipour, M. Razavi, P.-E. Honnet, V. Avijeet, <strong>J. P. Zuluaga</strong>."
+  featured: true
+
 - title: "Unifying Global and Near-Context Biasing in a Single Trie Pass"
   year: 2025
   venue: "TSD"
   authors: "I. Thorbecke, E. Villatoro-Tello, <strong>J. P. Zuluaga</strong>, S. Kumar, S. Burdisso, P. Rangappa, A. Carofilis, S. Madikeri, P. Motlicek, K. Pandia, K. Hacioglu, A. Stolcke."
   summary: "Single-pass trie unifies global vocabulary biasing with utterance-level context biasing for transducer ASR."
   paper: "https://doi.org/10.1007/978-3-032-02548-7_15"
+  arxiv: "https://arxiv.org/abs/2409.13514"
   featured: true
 
 - title: "Speech Data Selection for Efficient ASR Fine-Tuning"
@@ -30,6 +53,14 @@
   arxiv: "https://arxiv.org/abs/2407.04439"
   featured: true
 
+- title: "Fine-Tuning Pretrained Models with NVIB for Improved Generalisation"
+  year: 2025
+  venue: "ICLR Workshop (SCSL)"
+  authors: "F. J. Fehr, A. E. Baia, X. Chang, A. C. Coman, K. El Hajal, D. El Zein, S. Kumar, <strong>J. P. Zuluaga</strong>, et al."
+  summary: "Extends NVIB regularisation to fine-tuning across speech, text, graphs, and vision, improving out-of-distribution generalisation."
+  paper: "https://openreview.net/forum?id=eX0VFgG4IS"
+  pdf: "https://openreview.net/pdf?id=eX0VFgG4IS"
+
 - title: "TokenVerse: Towards Unifying Speech and NLP Tasks via Transducer-based ASR"
   year: 2024
   venue: "EMNLP"
@@ -45,13 +76,6 @@
   summary: "Distill Whisper into a streaming transducer in hours instead of days, practical recipe for low-latency, low-resource ASR."
   paper: "https://aclanthology.org/2024.findings-emnlp.976/"
   arxiv: "https://arxiv.org/abs/2409.13499"
-
-- title: "LM-assisted keyword biasing with Aho-Corasick algorithm for Transducer-based ASR"
-  year: 2024
-  venue: "arXiv"
-  authors: "I. Nigmatulina, S. Madikeri, E. Villatoro-Tello, P. Motlicek, <strong>J. P. Zuluaga</strong>, K. Pandia, A. Ganapathiraju."
-  summary: "Aho-Corasick keyword spotting fused with an LM during transducer decoding, boosts rare-word recognition without retraining."
-  arxiv: "https://arxiv.org/abs/2409.13514"
 
 - title: "Contextual Biasing for Keyword Recognition on Low-Resource Air Traffic Control Data"
   year: 2024
@@ -171,10 +195,12 @@
   arxiv: "https://arxiv.org/abs/2212.07164"
 
 - title: "ATCO2 Corpus: A Large-Scale Dataset for Research on Automatic Speech Recognition and Natural Language Understanding of Air Traffic Control Communications"
-  year: 2023
-  venue: "arXiv"
+  year: 2024
+  venue: "DMLR"
   authors: "<strong>J. P. Zuluaga</strong>, K. Vesely, I. Szoke, P. Motlicek, M. Kocour, M. Rigault, K. Choukri, A. Prasad, S. Sarfjoo, I. Nigmatulina, C. Cevenini, P. Kolcarek, A. Tart, J. Cernocky, D. Klakow."
   summary: "5,000 hours of Air Traffic Control communications, the largest open ATC speech corpus."
+  paper: "https://data.mlr.press/v2/v02-5.html"
+  pdf: "https://data.mlr.press/assets/pdf/v02-5.pdf"
   arxiv: "https://arxiv.org/abs/2211.04054"
   code: "https://github.com/idiap/atco2-corpus"
 

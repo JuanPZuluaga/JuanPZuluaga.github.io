@@ -1,7 +1,7 @@
 {{- /* Auto-generate a BibTeX entry from a publication record (passed as context).
        Heuristic entry type: arXiv -> @misc, known journals -> @article, else @inproceedings.
        Authors: strip HTML, "et al." -> "and others", comma-separated -> " and ". */ -}}
-{{- $journals := slice "JMLR" "Electronics" "CMBBE" "Journal of Medical Engineering & Technology" "Vibroengineering Procedia" "MDPI Proceedings" -}}
+{{- $journals := slice "JMLR" "DMLR" "Electronics" "CMBBE" "Journal of Medical Engineering & Technology" "Vibroengineering Procedia" "MDPI Proceedings" -}}
 {{- $authors := .authors | plainify -}}
 {{- $authors = replace $authors ", et al." " and others" -}}
 {{- $authors = replace $authors ", " " and " -}}
