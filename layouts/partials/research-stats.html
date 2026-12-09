@@ -1,0 +1,33 @@
+{{- $c := hugo.Data.citations -}}
+{{- $pubs := hugo.Data.publications -}}
+{{- $years := slice -}}{{- range $pubs }}{{ $years = $years | append .year }}{{ end -}}
+{{- $years = sort ($years | uniq) -}}
+{{- $maxP := 0 -}}{{- range $years }}{{ $n := len (where $pubs "year" .) }}{{ if gt $n $maxP }}{{ $maxP = $n }}{{ end }}{{ end -}}
+{{- $maxC := 0 -}}{{- range $c.citations_by_year }}{{ if gt .citations $maxC }}{{ $maxC = .citations }}{{ end }}{{ end -}}
+<section class="rstats" aria-label="Research at a glance">
+  <div class="rstats__tiles">
+    <div class="rstats__tile"><span class="rstats__num">{{ len $pubs }}</span><span class="rstats__lbl">papers</span></div>
+    <div class="rstats__tile"><span class="rstats__num">{{ lang.FormatNumber 0 $c.citations }}</span><span class="rstats__lbl">citations</span></div>
+    <div class="rstats__tile"><span class="rstats__num">{{ $c.h_index }}</span><span class="rstats__lbl">h-index</span></div>
+    <div class="rstats__tile"><span class="rstats__num">{{ $c.i10_index }}</span><span class="rstats__lbl">i10-index</span></div>
+  </div>
+  <div class="rstats__charts">
+    <figure class="mini">
+      <figcaption>papers per year</figcaption>
+      <div class="mini__bars">
+        {{- range $years }}{{ $n := len (where $pubs "year" .) }}
+        <div class="mini__col" title="{{ . }}: {{ $n }} papers"><span class="mini__v">{{ $n }}</span><div class="mini__bar" style="height:{{ div (mul $n 64.0) $maxP }}px"></div><span class="mini__x">{{ substr (string .) 2 2 }}</span></div>
+        {{- end }}
+      </div>
+    </figure>
+    <figure class="mini">
+      <figcaption>citations per year</figcaption>
+      <div class="mini__bars">
+        {{- range $c.citations_by_year }}
+        <div class="mini__col" title="{{ .year }}: {{ .citations }} citations"><span class="mini__v">{{ .citations }}</span><div class="mini__bar mini__bar--alt" style="height:{{ div (mul .citations 64.0) $maxC }}px"></div><span class="mini__x">{{ substr (string .year) 2 2 }}</span></div>
+        {{- end }}
+      </div>
+    </figure>
+  </div>
+  <p class="rstats__src">Citations from {{ $c.source }}, updated {{ (time $c.updated).Format "2 Jan 2006" }}. <a href="https://scholar.google.com/citations?user=_9_Ja2MAAAAJ&hl=en" target="_blank" rel="noopener" class="ext">Google Scholar</a></p>
+</section>

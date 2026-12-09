@@ -1,0 +1,73 @@
+{
+  "source": "Semantic Scholar",
+  "updated": "2026-12-09",
+  "citations": 998,
+  "h_index": 16,
+  "i10_index": 21,
+  "papers": 45,
+  "citations_by_year": [
+    {
+      "year": 2019,
+      "citations": 7
+    },
+    {
+      "year": 2020,
+      "citations": 22
+    },
+    {
+      "year": 2021,
+      "citations": 69
+    },
+    {
+      "year": 2022,
+      "citations": 104
+    },
+    {
+      "year": 2023,
+      "citations": 216
+    },
+    {
+      "year": 2024,
+      "citations": 226
+    },
+    {
+      "year": 2025,
+      "citations": 230
+    },
+    {
+      "year": 2026,
+      "citations": 252
+    }
+  ],
+  "per_paper": {
+    "unifyingglobalandnearcontextbiasinginasingletriepass": 5,
+    "xlsrtransducerstreamingasrforselfsupervisedpretrainedmodels": 16,
+    "finetuningpretrainedmodelswithnvibforimprovedgeneralisation": 0,
+    "tokenversetowardsunifyingspeechandnlptasksviatransducerbased": 3,
+    "faststreamingtransducerasrprototypingviaknowledgedistillatio": 5,
+    "opensourceconversationalaiwithspeechbrain10": 123,
+    "endtoendsinglechannelspeakerturnawareconversationalspeechtra": 4,
+    "hyperconformermultiheadhypermixerforefficientspeechrecogniti": 13,
+    "implementingcontextualbiasingingpudecoderforonlineasr": 6,
+    "effectivenessoftextacousticandlatticebasedrepresentationsins": 3,
+    "avirtualsimulationpilotagentfortrainingofairtrafficcontrolle": 39,
+    "lessonslearnedinatco25000hoursofairtrafficcontrolcommunicati": 6,
+    "commonaccentexploringlargeacousticpretrainedmodelsforaccentc": 56,
+    "howdoespretrainedwav2vec20performondomainshiftedasranextensi": 68,
+    "bertrafficbertbasedjointspeakerroleandspeakerchangedetection": 29,
+    "atwostepapproachtoleveragecontextualdataspeechrecognitionina": 19,
+    "idiaperscausalnewscorpus2022efficientcausalrelationidentific": 6,
+    "idiaperscausalnewscorpus2022extractingcauseeffectsignaltripl": 4,
+    "speechandnaturallanguageprocessingtechnologiesforpseudopilot": 7,
+    "atco2corpusalargescaledatasetforresearchonautomaticspeechrec": 65,
+    "contextualsemisupervisedlearninganapproachtoleverageairsurve": 31,
+    "grammarbasedidentificationofspeakerroleforimprovingatcoandpi": 10,
+    "improvingcallsignrecognitionwithairsurveillancedatainairtraf": 21,
+    "domainadversarialbasedmodelwithphonologicalknowledgeforcross": 3,
+    "automaticcallsigndetectionmatchingairsurveillancedatawithair": 37,
+    "automaticspeechrecognitionbenchmarkforairtrafficcommunicatio": 38,
+    "pkwrapapytorchpackageforlfmmitrainingofacousticmodels": 20,
+    "acnnbasedmethodologyforbreastcancerdiagnosisusingthermalimag": 200,
+    "asurveyofbreastcancerscreeningtechniquesthermographyandelect": 60
+  }
+}
