@@ -82,9 +82,6 @@ disableKinds = ["taxonomy", "term"]
   [[params.socialIcons]]
     name = "email"
     url = "mailto:juan.zuluaga@eu4m.eu"
-  [[params.socialIcons]]
-    name = "rss"
-    url = "/index.xml"
 
   [params.fuseOpts]
     isCaseSensitive = false

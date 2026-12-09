@@ -326,6 +326,47 @@ img.home-hero__photo {
   border-bottom: 1px solid var(--c-border);
 }
 
+/* Upcoming event callout (home) */
+.upcoming {
+  margin-block: var(--s-6) var(--s-5);
+  padding: var(--s-4) var(--s-5);
+  border: 1px solid var(--c-border);
+  border-left: 3px solid var(--c-accent);
+  border-radius: var(--radius);
+  background: var(--c-surface);
+}
+.upcoming p { margin: 0; }
+.upcoming__label {
+  font-family: var(--f-mono);
+  font-size: 0.85rem;
+  color: var(--c-accent);
+}
+.upcoming__intro {
+  margin-top: var(--s-1) !important;
+  color: var(--c-muted);
+}
+.upcoming__list {
+  list-style: none;
+  margin: var(--s-3) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-2);
+}
+.upcoming__list li { margin: 0; }
+.upcoming__when {
+  display: inline-block;
+  min-width: 8.5em;
+  font-family: var(--f-mono);
+  font-size: 0.85rem;
+  color: var(--c-text);
+}
+.upcoming__where {
+  font-size: 0.85rem;
+  color: var(--c-muted);
+  white-space: nowrap;
+}
+.upcoming__where::before { content: "· "; }
+
 /* Currently list */
 .currently {
   display: grid;

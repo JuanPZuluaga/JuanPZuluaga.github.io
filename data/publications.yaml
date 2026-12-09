@@ -5,6 +5,13 @@
 # so the name is highlighted in the byline.
 # =============================================================
 
+- title: "OmniTag-LLM: Multilingual Multitask Speech Tagging"
+  year: 2026
+  venue: "arXiv"
+  authors: "A. Farhadipour, F. Verdini, A. Asonitis, P.-E. Honnet, M. Razavi, V. Avijeet, <strong>J. P. Zuluaga</strong>."
+  summary: "OmniTag-Bench, a five-language benchmark where one audio clip yields one JSON object: transcript, emotion, gender, language ID, and token-level NER. A LoRA-tuned Qwen3-Omni improves on all tasks and transfers to unseen Dutch."
+  arxiv: "https://arxiv.org/abs/2611.18589"
+
 - title: "GRAFT: Grafted Reference Audio for Fine-grained Pronunciation in Zero-shot Text-to-Speech"
   year: 2026
   venue: "IEEE SLT"
@@ -25,6 +32,8 @@
   year: 2026
   venue: "IEEE SLT"
   authors: "F. Verdini, A. Asonitis, A. Farhadipour, M. Razavi, P.-E. Honnet, V. Avijeet, <strong>J. P. Zuluaga</strong>."
+  summary: "Steers speaking rate in autoregressive TTS at inference time, without retraining, by clamping one decoder block's activation along a discovered speed axis."
+  arxiv: "https://arxiv.org/abs/2609.33810"
   featured: true
 
 - title: "Unifying Global and Near-Context Biasing in a Single Trie Pass"

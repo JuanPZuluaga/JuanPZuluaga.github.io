@@ -26,8 +26,18 @@
   </div>
 </section>
 
+<aside class="upcoming" aria-label="Upcoming">
+  <p class="upcoming__label">upcoming · <a href="https://attend.ieee.org/slt-2026/" target="_blank" rel="noopener" class="ext">IEEE SLT 2026</a>, Palermo · Dec 13–16</p>
+  <p class="upcoming__intro">Presenting three posters on TTS. Come say hi.</p>
+  <ul class="upcoming__list">
+    <li><span class="upcoming__when">Sun 13 · 10:30</span> <a href="https://arxiv.org/abs/2609.13150" target="_blank" rel="noopener">The Limits of Reference-Free Speech Quality Metrics</a> <span class="upcoming__where">Poster Session 1</span></li>
+    <li><span class="upcoming__when">Sun 13 · 14:30</span> <a href="https://arxiv.org/abs/2607.02633" target="_blank" rel="noopener">GRAFT: Pronunciation Control in Zero-Shot TTS</a> <span class="upcoming__where">Poster Session 2</span></li>
+    <li><span class="upcoming__when">Mon 14 · 14:30</span> <a href="https://arxiv.org/abs/2609.33810" target="_blank" rel="noopener">Controlling Speaking Rate via Activation Steering</a> <span class="upcoming__where">Poster Session 4</span></li>
+  </ul>
+</aside>
+
 <div class="stats">
-  <span><strong>40+</strong> publications</span>
+  <span><strong>{{ len hugo.Data.publications }}</strong> publications</span>
   <span class="stats__side">Interspeech · ICASSP · EMNLP · SLT · JMLR · TSD</span>
 </div>
 
@@ -39,11 +49,12 @@
 <p>
   I completed my PhD at <a href="https://www.epfl.ch/" target="_blank" rel="noopener" class="ext">EPFL</a> and <a href="https://www.idiap.ch/" target="_blank" rel="noopener" class="ext">IDIAP</a> in 2024.
   My thesis tackled automatic speech recognition for air traffic control, one of the hardest real-world ASR domains.
-  Along the way I built the <a href="/projects/atco2-corpus/">ATCO2 corpus</a>, fine-tuned self-supervised models for this domain,
+  Along the way I built the <a href="{{ "projects/#atco2-corpus" | relURL }}">ATCO2 corpus</a>, fine-tuned self-supervised models for this domain,
   and published work on speaker diarization, speaker role detection, and contextual ASR.
 </p>
 <p>
-  Before Agigo, I interned at <strong>Apple</strong> (ML for ASR on tail named entities) and
+  Before Agigo, I was a Research Engineer at <strong>Telepathy Labs</strong> (speech for conversational AI agents),
+  and during my PhD I interned at <strong>Apple</strong> (ML for ASR on tail named entities) and
   at <strong>AWS</strong> (speech translation and transcription).
   I hold master's and bachelor's degrees in Mechatronics Engineering from Universidad de Oviedo and Universidad Autónoma del Caribe.
 </p>
