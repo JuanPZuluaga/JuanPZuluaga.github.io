@@ -1,73 +1,86 @@
 {
-  "source": "Semantic Scholar",
+  "source": "Google Scholar",
   "updated": "2026-12-09",
-  "citations": 998,
-  "h_index": 16,
-  "i10_index": 21,
-  "papers": 45,
+  "citations": 1514,
+  "h_index": 21,
+  "i10_index": 28,
   "citations_by_year": [
     {
-      "year": 2019,
-      "citations": 7
-    },
-    {
       "year": 2020,
-      "citations": 22
+      "citations": 24
     },
     {
       "year": 2021,
-      "citations": 69
+      "citations": 82
     },
     {
       "year": 2022,
-      "citations": 104
+      "citations": 137
     },
     {
       "year": 2023,
-      "citations": 216
+      "citations": 306
     },
     {
       "year": 2024,
-      "citations": 226
+      "citations": 242
     },
     {
       "year": 2025,
-      "citations": 230
+      "citations": 332
     },
     {
       "year": 2026,
-      "citations": 252
+      "citations": 354
     }
   ],
   "per_paper": {
-    "unifyingglobalandnearcontextbiasinginasingletriepass": 5,
+    "acnnbasedmethodologyforbreastcancerdiagnosisusingthermalimag": 279,
+    "opensourceconversationalaiwithspeechbrain10": 143,
+    "atco2corpusalargescaledatasetforresearchonautomaticspeechrec": 99,
+    "howdoespretrainedwav2vec20performondomainshiftedasranextensi": 96,
+    "asurveyofbreastcancerscreeningtechniquesthermographyandelect": 87,
+    "commonaccentexploringlargeacousticpretrainedmodelsforaccentc": 72,
+    "automaticspeechrecognitionbenchmarkforairtrafficcommunicatio": 65,
+    "avirtualsimulationpilotagentfortrainingofairtrafficcontrolle": 56,
+    "automaticcallsigndetectionmatchingairsurveillancedatawithair": 55,
+    "bertrafficbertbasedjointspeakerroleandspeakerchangedetection": 45,
+    "contextualsemisupervisedlearninganapproachtoleverageairsurve": 40,
+    "lessonslearnedintranscribing5000hofairtrafficcontrolcommunic": 37,
+    "boostingofcontextualinformationinasrforairtrafficcallsignrec": 36,
+    "atwostepapproachtoleveragecontextualdataspeechrecognitionina": 33,
+    "aportablebreastcancerdetectionsystembasedonsmartphonewithinf": 33,
+    "automaticspeechrecognitionandunderstandingforradarlabelmaint": 32,
+    "improvingcallsignrecognitionwithairsurveillancedatainairtraf": 29,
+    "readbackerrordetectionbyautomaticspeechrecognitionandunderst": 28,
+    "pkwrapapytorchpackageforlfmmitrainingofacousticmodels": 24,
+    "validatingautomaticspeechrecognitionandunderstandingforprefi": 23,
+    "hyperconformermultiheadhypermixerforefficientspeechrecogniti": 21,
+    "automaticprocessingpipelineforcollectingandannotatingairtraf": 21,
+    "grammarbasedspeakerroleidentificationforairtrafficcontrolspe": 18,
     "xlsrtransducerstreamingasrforselfsupervisedpretrainedmodels": 16,
-    "finetuningpretrainedmodelswithnvibforimprovedgeneralisation": 0,
-    "tokenversetowardsunifyingspeechandnlptasksviatransducerbased": 3,
-    "faststreamingtransducerasrprototypingviaknowledgedistillatio": 5,
-    "opensourceconversationalaiwithspeechbrain10": 123,
-    "endtoendsinglechannelspeakerturnawareconversationalspeechtra": 4,
-    "hyperconformermultiheadhypermixerforefficientspeechrecogniti": 13,
-    "implementingcontextualbiasingingpudecoderforonlineasr": 6,
-    "effectivenessoftextacousticandlatticebasedrepresentationsins": 3,
-    "avirtualsimulationpilotagentfortrainingofairtrafficcontrolle": 39,
-    "lessonslearnedinatco25000hoursofairtrafficcontrolcommunicati": 6,
-    "commonaccentexploringlargeacousticpretrainedmodelsforaccentc": 56,
-    "howdoespretrainedwav2vec20performondomainshiftedasranextensi": 68,
-    "bertrafficbertbasedjointspeakerroleandspeakerchangedetection": 29,
-    "atwostepapproachtoleveragecontextualdataspeechrecognitionina": 19,
+    "anautomaticspeakerclusteringpipelinefortheairtrafficcommunic": 11,
+    "speechandnaturallanguageprocessingtechnologiesforpseudopilot": 11,
+    "implementingcontextualbiasingingpudecoderforonlineasr": 10,
+    "techniquesforwaterdisinfectiondecontaminationanddesalinizati": 10,
+    "speechdataselectionforefficientasrfinetuningusingdomainclass": 9,
+    "designandconstructionameasureroftotalbodywaterfatmassandfatf": 7,
+    "faststreamingtransducerasrprototypingviaknowledgedistillatio": 6,
+    "endtoendsinglechannelspeakerturnawareconversationalspeechtra": 6,
+    "idiaperscausalnewscorpus2022extractingcauseeffectsignaltripl": 6,
     "idiaperscausalnewscorpus2022efficientcausalrelationidentific": 6,
-    "idiaperscausalnewscorpus2022extractingcauseeffectsignaltripl": 4,
-    "speechandnaturallanguageprocessingtechnologiesforpseudopilot": 7,
-    "atco2corpusalargescaledatasetforresearchonautomaticspeechrec": 65,
-    "contextualsemisupervisedlearninganapproachtoleverageairsurve": 31,
-    "grammarbasedidentificationofspeakerroleforimprovingatcoandpi": 10,
-    "improvingcallsignrecognitionwithairsurveillancedatainairtraf": 21,
-    "domainadversarialbasedmodelwithphonologicalknowledgeforcross": 3,
-    "automaticcallsigndetectionmatchingairsurveillancedatawithair": 37,
-    "automaticspeechrecognitionbenchmarkforairtrafficcommunicatio": 38,
-    "pkwrapapytorchpackageforlfmmitrainingofacousticmodels": 20,
-    "acnnbasedmethodologyforbreastcancerdiagnosisusingthermalimag": 200,
-    "asurveyofbreastcancerscreeningtechniquesthermographyandelect": 60
+    "domainadversarialbasedmodelwithphonologicalknowledgeforcross": 6,
+    "diseoyconstruccindeunrobotcartesianode3gradosdelibertad": 6,
+    "effectivenessoftextacousticandlatticebasedrepresentationsins": 5,
+    "breastcancerdiagnosisusingmachinelearningtechniques": 5,
+    "legalandethicalchallengesinrecordingairtrafficcontrolspeech": 5,
+    "unifyingglobalandnearcontextbiasinginasingletriepass": 4,
+    "lowresourcespeechrecognitionandunderstandingforchallengingap": 3,
+    "tokenverseunifyingspeechandnlptasksviatransducerbasedasr": 3,
+    "thelimitsofreferencefreespeechqualitymetricsasevaluatorsandr": 2,
+    "finetuningpretrainedmodelswithnvibforimprovedgeneralisation": 2,
+    "controllingspeakingrateinautoregressivettsviaactivationsteer": 1,
+    "graftgraftedreferenceaudioforfinegrainedpronunciationinzeros": 1,
+    "precordialsignaldetectionsystembyseismocardiography": 1
   }
 }
