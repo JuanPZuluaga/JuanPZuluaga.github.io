@@ -19,6 +19,7 @@
   summary: "Per-word pronunciation control for codec-LM TTS from a short spoken hint of the word, fixing rare names, loanwords, and technical terms in any target voice."
   arxiv: "https://arxiv.org/abs/2607.02633"
   featured: true
+  thumb: "graft.webp"
 
 - title: "The Limits of Reference-Free Speech Quality Metrics as Evaluators and Rewards on Modern Text-to-Speech"
   year: 2026
@@ -27,6 +28,7 @@
   summary: "UTMOS, DNSMOS and SCOREQ break down on modern defect-free TTS and invite reward hacking; a calibrated composite of metrics is a stronger evaluator and reward."
   arxiv: "https://arxiv.org/abs/2609.13150"
   featured: true
+  thumb: "reference-free-metrics.webp"
 
 - title: "Controlling Speaking Rate in Autoregressive TTS via Activation Steering"
   year: 2026
@@ -35,6 +37,7 @@
   summary: "Steers speaking rate in autoregressive TTS at inference time, without retraining, by clamping one decoder block's activation along a discovered speed axis."
   arxiv: "https://arxiv.org/abs/2609.33810"
   featured: true
+  thumb: "speaking-rate-steering.webp"
 
 - title: "Unifying Global and Near-Context Biasing in a Single Trie Pass"
   year: 2025
@@ -43,7 +46,6 @@
   summary: "Single-pass trie unifies global vocabulary biasing with utterance-level context biasing for transducer ASR."
   paper: "https://doi.org/10.1007/978-3-032-02548-7_15"
   arxiv: "https://arxiv.org/abs/2409.13514"
-  featured: true
 
 - title: "Speech Data Selection for Efficient ASR Fine-Tuning"
   year: 2025
@@ -52,7 +54,6 @@
   summary: "A domain classifier plus pseudo-label filtering cuts ASR fine-tuning compute by ~40% at matched WER."
   paper: "https://ieeexplore.ieee.org/abstract/document/10888138/"
   pdf: "https://publications.idiap.ch/attachments/papers/2025/Rangappa_ICASSP2025_2025.pdf"
-  featured: true
 
 - title: "XLSR-Transducer: Streaming ASR for Self-Supervised Pretrained Models"
   year: 2025
@@ -60,7 +61,6 @@
   authors: "S. Madikeri, <strong>J. P. Zuluaga</strong>, P. Rangappa, J. Villatoro-Tello, P. Motlicek."
   summary: "Streaming ASR atop a frozen self-supervised backbone, without sacrificing non-streaming accuracy."
   arxiv: "https://arxiv.org/abs/2407.04439"
-  featured: true
 
 - title: "Fine-Tuning Pretrained Models with NVIB for Improved Generalisation"
   year: 2025
@@ -100,6 +100,7 @@
   paper: "https://jmlr.org/papers/v25/24-0991.html"
   code: "https://github.com/speechbrain/speechbrain"
   featured: true
+  thumb: "speechbrain-1.webp"
 
 - title: "End-to-end single-channel speaker-turn aware conversational speech translation"
   year: 2023
@@ -109,7 +110,6 @@
   paper: "https://aclanthology.org/2023.emnlp-main.493/"
   arxiv: "https://arxiv.org/abs/2311.00697"
   code: "https://github.com/amazon-science/stac-speech-translation"
-  featured: true
 
 - title: "HyperConformer: Multi-Head HyperMixer for Efficient Speech Recognition"
   year: 2023
@@ -117,7 +117,6 @@
   authors: "F. Mai, <strong>J. P. Zuluaga</strong>, T. Parcollet, P. Motlicek."
   summary: "Replaces Conformer attention with HyperMixer, matching accuracy at a fraction of the compute."
   arxiv: "https://arxiv.org/abs/2305.18281"
-  featured: true
 
 - title: "Implementing Contextual Biasing in GPU Decoder for Online ASR"
   year: 2023
@@ -156,7 +155,6 @@
   arxiv: "https://arxiv.org/abs/2305.18283"
   code: "https://github.com/JuanPZuluaga/accent-recog-slt2022"
   model: "https://huggingface.co/Jzuluaga/accent-id-commonaccent_ecapa"
-  featured: true
 
 - title: "How Does Pre-Trained Wav2Vec 2.0 Perform on Domain Shifted ASR? An Extensive Benchmark on Air Traffic Control Communications"
   year: 2022
@@ -166,7 +164,6 @@
   arxiv: "https://arxiv.org/abs/2203.16822"
   code: "https://github.com/idiap/w2v2-air-traffic"
   model: "https://huggingface.co/Jzuluaga/wav2vec2-large-960h-lv60-self-en-atc-atcosim"
-  featured: true
 
 - title: "BERTraffic: BERT-based Joint Speaker Role and Speaker Change Detection for Air Traffic Control Communications"
   year: 2022
@@ -212,6 +209,8 @@
   pdf: "https://data.mlr.press/assets/pdf/v02-5.pdf"
   arxiv: "https://arxiv.org/abs/2211.04054"
   code: "https://github.com/idiap/atco2-corpus"
+  featured: true
+  thumb: "atco2-corpus.webp"
 
 - title: "Contextual Semi-Supervised Learning: An Approach to Leverage Air-Surveillance and Untranscribed ATC Data in ASR Systems"
   year: 2021

@@ -6,6 +6,11 @@
       <span class="exp-item__date">
         {{- .start }}{{ if .end }} – {{ if eq .end "present" }}present{{ else }}{{ .end }}{{ end }}{{ end -}}
       </span>
+      {{- if .logo }}
+      <img class="exp-item__logo" src="{{ printf "logos/%s" .logo | relURL }}" alt=""  loading="lazy">
+      {{- else }}
+      <span class="exp-item__logo exp-item__logo--initials" aria-hidden="true">{{ delimit (findRE `\b[A-Z]` .org 2) "" }}</span>
+      {{- end }}
       {{- if .url }}
       <a href="{{ .url }}" class="exp-item__org ext" target="_blank" rel="noopener">{{ .org }}</a>
       {{- else }}

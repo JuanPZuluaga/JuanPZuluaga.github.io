@@ -5,7 +5,9 @@ Scholar sometimes blocks automated requests (CAPTCHA), especially from CI runner
 When that happens the previous file is kept untouched, so numbers never regress.
 Manual override: edit data/citations.json by hand; the next successful fetch overwrites it.
 """
-import datetime, html, json, pathlib, re, sys, urllib.request
+import datetime, difflib, html, json, pathlib, re, sys, urllib.request
+
+import yaml  # PyYAML
 
 SCHOLAR_ID = "_9_Ja2MAAAAJ"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -28,7 +30,16 @@ def parse(s):
     years = [int(y) for y in re.findall(r'class="gsc_g_t"[^>]*>(\d{4})<', s)]
     counts = [int(c) for c in re.findall(r'class="gsc_g_al">(\d+)<', s)]
     rows = re.findall(r'class="gsc_a_at">(.*?)</a>.*?class="gsc_a_ac gs_ibl"[^>]*>(\d*)<', s, re.S)
-    per_paper = {norm(html.unescape(t)): int(c) for t, c in rows if c}
+    scholar = {norm(html.unescape(t)): int(c) for t, c in rows if c}
+    # Key counts by the titles in data/publications.yaml (what the templates look up),
+    # matching Scholar titles approximately since wording often differs slightly.
+    pubs = yaml.safe_load(open(ROOT / "data/publications.yaml"))
+    per_paper = {}
+    for p in pubs:
+        k = norm(p["title"])
+        best = difflib.get_close_matches(k, list(scholar), n=1, cutoff=0.75)
+        if best:
+            per_paper[k] = scholar[best[0]]
     return {
         "source": "Google Scholar",
         "updated": datetime.date.today().isoformat(),
@@ -44,7 +55,7 @@ def main():
         print(f"Scholar fetch failed, keeping existing {OUT.name}: {e}", file=sys.stderr)
         return 0
     OUT.write_text(json.dumps(data, indent=2) + "\n")
-    print(f"citations={data['citations']} h={data['h_index']} i10={data['i10_index']} papers={len(data['per_paper'])}")
+    print(f"citations={data['citations']} h={data['h_index']} i10={data['i10_index']} matched={len(data['per_paper'])} papers")
     return 0
 
 if __name__ == "__main__":

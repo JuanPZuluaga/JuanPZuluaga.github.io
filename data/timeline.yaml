@@ -2,10 +2,12 @@
 # Experience & Education timeline, single source of truth.
 # Used by layouts/partials/experience-timeline.html.
 # type: "work" | "education"
+# logo: file in static/logos/ (blank shows initials)
 # end: leave blank for ongoing roles, "present" shows "Present"
 # =============================================================
 
 - id: agigo
+  logo: "agigo.png"
   type: work
   title: "Senior Research Scientist"
   org: "Agigo AG"
@@ -16,6 +18,7 @@
   description: "Production speech-and-audio LLMs, synthetic conversational data, GPU-efficient multi-client inference for real-world ASR and TTS deployments."
 
 - id: telepathy
+  logo: ""
   type: work
   title: "Research Engineer"
   org: "Telepathy Labs"
@@ -26,6 +29,7 @@
   description: "Speech recognition, understanding, and generation for conversational AI agents."
 
 - id: apple
+  logo: "apple.png"
   type: work
   title: "ML Engineer Intern"
   org: "Apple"
@@ -36,6 +40,7 @@
   description: "Discriminative training of language models for ASR on tail named-entity data."
 
 - id: aws
+  logo: "aws.png"
   type: work
   title: "Applied Scientist Intern"
   org: "Amazon Web Services"
@@ -46,6 +51,7 @@
   description: "Joint speech-to-text translation and transcription research. Work published at EMNLP 2023."
 
 - id: idiap-phd
+  logo: "idiap.svg"
   type: education
   title: "PhD Researcher"
   org: "Idiap Research Institute & EPFL"
@@ -56,6 +62,7 @@
   description: "Thesis: <em>Low-Resource Speech Recognition and Understanding for Challenging Applications</em>. Advised by Dr. Petr Motlicek and Prof. Hervé Bourlard."
 
 - id: idiap-engineer
+  logo: "idiap.svg"
   type: work
   title: "Research Engineer"
   org: "Idiap Research Institute"
@@ -66,6 +73,7 @@
   description: "ATCO2 project (SESAR JU · EU Horizon 2020). Automatic speech recognition and contextual understanding for air traffic control communications."
 
 - id: eu4m-msc
+  logo: ""
   type: education
   title: "MSc · Erasmus Mundus EU4M"
   org: "Universidad de Oviedo"
@@ -76,6 +84,7 @@
   description: "Mechatronics & Micro-Mechatronics. Fully funded Erasmus Mundus scholarship (EU Commission). Thesis on computer vision for breast cancer diagnosis."
 
 - id: uac-bsc
+  logo: "uac.png"
   type: education
   title: "BSc · Mechatronics Engineering"
   org: "Universidad Autónoma del Caribe"

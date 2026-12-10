@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  actions: write   # to trigger the deploy workflow (pushes by GITHUB_TOKEN don't)
 
 jobs:
   update:
@@ -17,7 +16,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install pyyaml
       - run: python scripts/update_citations.py
+      # The daily deploy run picks up the new numbers (pushes made with
+      # GITHUB_TOKEN do not trigger the deploy workflow themselves).
       - name: Commit if changed
         run: |
           if git diff --quiet -- data/citations.json; then echo "No change"; exit 0; fi
@@ -26,6 +28,3 @@ jobs:
           git add data/citations.json
           git commit -m "data: refresh citation stats"
           git push
-          gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}"
-        env:
-          GH_TOKEN: ${{ github.token }}
