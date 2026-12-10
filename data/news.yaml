@@ -5,10 +5,6 @@
 # =============================================================
 
 - date: "Dec 2026"
-  text: "AGIGO highlighted our three IEEE SLT 2026 papers on TTS controllability and evaluation."
-  url: ""   # TODO: add the LinkedIn post link
-
-- date: "Dec 2026"
   text: "Presenting three posters at IEEE SLT 2026 in Palermo: GRAFT, reference-free TTS metrics, and speaking-rate steering."
   url: "https://attend.ieee.org/slt-2026/"
 
