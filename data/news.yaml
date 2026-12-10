@@ -1,0 +1,25 @@
+# =============================================================
+# News, newest first. Shown on the home page (latest 6).
+# date: "Mon YYYY" text as displayed. url is optional.
+# text may contain simple HTML.
+# =============================================================
+
+- date: "Dec 2026"
+  text: "Presenting three posters at IEEE SLT 2026 in Palermo: GRAFT, reference-free TTS metrics, and speaking-rate steering."
+  url: "https://attend.ieee.org/slt-2026/"
+
+- date: "Nov 2026"
+  text: "OmniTag-LLM preprint out: one omni model for transcript, emotion, gender, language ID and NER across five languages."
+  url: "https://arxiv.org/abs/2611.18589"
+
+- date: "2025"
+  text: "Joined Agigo AG in Zürich as Senior Research Scientist."
+  url: "https://agigo.ai"
+
+- date: "2025"
+  text: "Two papers at ICASSP 2025 (speech data selection, XLSR-Transducer) and one at TSD 2025 (trie-based contextual biasing)."
+  url: ""
+
+- date: "2024"
+  text: "Completed my PhD at EPFL &amp; Idiap on low-resource speech recognition and understanding."
+  url: ""

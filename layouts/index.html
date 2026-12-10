@@ -26,6 +26,8 @@
   </div>
 </section>
 
+{{- /* Shown until the conference ends; the daily scheduled build after Dec 16 drops it. */}}
+{{- if lt now (time "2026-12-17T00:00:00+01:00") }}
 <aside class="upcoming" aria-label="Upcoming">
   <p class="upcoming__label">upcoming · <a href="https://attend.ieee.org/slt-2026/" target="_blank" rel="noopener" class="ext">IEEE SLT 2026</a>, Palermo · Dec 13–16</p>
   <p class="upcoming__intro">Presenting three posters on TTS. Come say hi.</p>
@@ -35,11 +37,14 @@
     <li><span class="upcoming__when">Mon 14 · 14:30</span> <a href="https://arxiv.org/abs/2609.33810" target="_blank" rel="noopener">Controlling Speaking Rate via Activation Steering</a> <span class="upcoming__where">Poster Session 4</span></li>
   </ul>
 </aside>
+{{- end }}
 
-<div class="stats">
-  <span><strong>{{ len hugo.Data.publications }}</strong> publications</span>
-  <span class="stats__side">Interspeech · ICASSP · EMNLP · SLT · JMLR · TSD</span>
-</div>
+<h2 class="section-heading">news</h2>
+{{ partial "news.html" . }}
+
+
+<h2 class="section-heading">research at a glance</h2>
+{{ partial "research-stats.html" . }}
 
 <h2 class="section-heading">about</h2>
 <p>
@@ -108,13 +113,7 @@
   </div>
 </div>
 
-<h2 class="section-heading">engineering</h2>
-<p>
-  I work across the full stack behind production speech and language AI, from low-level GPU kernels up to
-  high-concurrency serving. Deep systems knowledge paired with modern tooling lets me compress the loop from
-  idea to shipped system, and get outsized leverage from a small team.
-</p>
-<div class="ai-domains">
+<div class="ai-domains" style="margin-top: var(--s-5);">
   <span class="ai-domain">CUDA &amp; Triton kernel development</span>
   <span class="ai-domain">TTS systems &amp; controllability</span>
   <span class="ai-domain">LLM &amp; omni-modal inference</span>
@@ -135,10 +134,13 @@
   <a href="{{ "cv/" | relURL }}">→ full cv with education &amp; awards</a>
 </p>
 
-<h2 class="section-heading">featured publications</h2>
+<h2 class="section-heading">selected publications</h2>
 {{ partial "featured-pubs.html" . }}
 <p class="small" style="margin-top: var(--s-3);">
-  <a href="{{ "publications/" | relURL }}">→ all publications</a>
+  <a href="{{ "publications/" | relURL }}">→ all {{ len hugo.Data.publications }} publications</a>
 </p>
+
+<h2 class="section-heading">awards &amp; service</h2>
+{{ partial "recognition.html" . }}
 
 {{- end }}

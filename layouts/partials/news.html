@@ -1,0 +1,10 @@
+{{- with hugo.Data.news }}
+<ul class="news">
+  {{- range first 6 . }}
+  <li class="news__item">
+    <span class="news__date">{{ .date }}</span>
+    <span class="news__text">{{ .text | safeHTML }}{{ with .url }} <a href="{{ . }}" target="_blank" rel="noopener" class="ext">link</a>{{ end }}</span>
+  </li>
+  {{- end }}
+</ul>
+{{- end }}

@@ -1,0 +1,15 @@
+{{- $r := hugo.Data.recognition -}}
+<div class="recog">
+  <div>
+    <h3 class="recog__head">awards</h3>
+    <ul class="recog__list">
+      {{- range $r.awards }}<li><span class="recog__year">{{ .year }}</span> {{ .text }}</li>{{ end }}
+    </ul>
+  </div>
+  <div>
+    <h3 class="recog__head">service &amp; teaching</h3>
+    <ul class="recog__list recog__list--plain">
+      {{- range $r.service }}<li>{{ . }}</li>{{ end }}
+    </ul>
+  </div>
+</div>

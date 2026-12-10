@@ -1,0 +1,30 @@
+name: Update citation stats
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"   # Mondays 05:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python scripts/update_citations.py
+      # The daily deploy run picks up the new numbers (pushes made with
+      # GITHUB_TOKEN do not trigger the deploy workflow themselves).
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- data/citations.json; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/citations.json
+          git commit -m "data: refresh citation stats"
+          git push

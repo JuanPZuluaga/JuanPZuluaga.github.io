@@ -1,0 +1,73 @@
+{
+  "source": "Google Scholar",
+  "updated": "2026-12-10",
+  "citations": 1512,
+  "h_index": 21,
+  "i10_index": 28,
+  "citations_by_year": [
+    {
+      "year": 2020,
+      "citations": 24
+    },
+    {
+      "year": 2021,
+      "citations": 82
+    },
+    {
+      "year": 2022,
+      "citations": 137
+    },
+    {
+      "year": 2023,
+      "citations": 306
+    },
+    {
+      "year": 2024,
+      "citations": 243
+    },
+    {
+      "year": 2025,
+      "citations": 333
+    },
+    {
+      "year": 2026,
+      "citations": 350
+    }
+  ],
+  "per_paper": {
+    "graftgraftedreferenceaudioforfinegrainedpronunciationinzeros": 1,
+    "thelimitsofreferencefreespeechqualitymetricsasevaluatorsandr": 2,
+    "controllingspeakingrateinautoregressivettsviaactivationsteer": 1,
+    "unifyingglobalandnearcontextbiasinginasingletriepass": 4,
+    "speechdataselectionforefficientasrfinetuning": 9,
+    "xlsrtransducerstreamingasrforselfsupervisedpretrainedmodels": 16,
+    "finetuningpretrainedmodelswithnvibforimprovedgeneralisation": 2,
+    "tokenversetowardsunifyingspeechandnlptasksviatransducerbased": 3,
+    "faststreamingtransducerasrprototypingviaknowledgedistillatio": 6,
+    "opensourceconversationalaiwithspeechbrain10": 143,
+    "endtoendsinglechannelspeakerturnawareconversationalspeechtra": 6,
+    "hyperconformermultiheadhypermixerforefficientspeechrecogniti": 21,
+    "implementingcontextualbiasingingpudecoderforonlineasr": 10,
+    "effectivenessoftextacousticandlatticebasedrepresentationsins": 5,
+    "avirtualsimulationpilotagentfortrainingofairtrafficcontrolle": 55,
+    "lessonslearnedinatco25000hoursofairtrafficcontrolcommunicati": 37,
+    "commonaccentexploringlargeacousticpretrainedmodelsforaccentc": 73,
+    "howdoespretrainedwav2vec20performondomainshiftedasranextensi": 96,
+    "bertrafficbertbasedjointspeakerroleandspeakerchangedetection": 45,
+    "atwostepapproachtoleveragecontextualdataspeechrecognitionina": 33,
+    "idiaperscausalnewscorpus2022efficientcausalrelationidentific": 6,
+    "idiaperscausalnewscorpus2022extractingcauseeffectsignaltripl": 6,
+    "speechandnaturallanguageprocessingtechnologiesforpseudopilot": 10,
+    "atco2corpusalargescaledatasetforresearchonautomaticspeechrec": 98,
+    "contextualsemisupervisedlearninganapproachtoleverageairsurve": 40,
+    "boostingofcontextualinformationinasrforairtrafficcallsignrec": 36,
+    "improvingcallsignrecognitionwithairsurveillancedatainairtraf": 29,
+    "domainadversarialbasedmodelwithphonologicalknowledgeforcross": 6,
+    "automaticcallsigndetectionmatchingairsurveillancedatawithair": 55,
+    "automaticspeechrecognitionbenchmarkforairtrafficcommunicatio": 65,
+    "pkwrapapytorchpackageforlfmmitrainingofacousticmodels": 24,
+    "acnnbasedmethodologyforbreastcancerdiagnosisusingthermalimag": 279,
+    "asurveyofbreastcancerscreeningtechniquesthermographyandelect": 87,
+    "aportablebreastcancerdetectionsystembasedonsmartphonewithinf": 33
+  }
+}

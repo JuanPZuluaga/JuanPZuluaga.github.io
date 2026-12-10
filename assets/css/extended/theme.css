@@ -1476,3 +1476,64 @@ hr {
   border-color: color-mix(in srgb, var(--c-accent) 50%, var(--c-border));
   background: color-mix(in srgb, var(--c-accent) 8%, transparent);
 }
+
+/* ---------- research at a glance (citation stats) ---------- */
+.rstats { border: 1px solid var(--c-border); border-radius: var(--radius); background: var(--c-surface); padding: var(--s-5); margin: var(--s-4) 0 var(--s-6); }
+.rstats__tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--s-4); }
+.rstats__tile { display: flex; flex-direction: column; }
+.rstats__num { font-family: var(--f-display); font-size: 2rem; font-weight: 600; color: var(--c-text); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.rstats__lbl { font-family: var(--f-mono); font-size: .75rem; color: var(--c-muted); }
+.rstats__charts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-6); margin-top: var(--s-5); padding-top: var(--s-5); border-top: 1px solid var(--c-border); }
+.mini { margin: 0; }
+.mini figcaption { font-family: var(--f-mono); font-size: .72rem; color: var(--c-muted); margin-bottom: var(--s-2); }
+.mini__bars { display: flex; align-items: flex-end; gap: 6px; height: 96px; }
+.mini__col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+.mini__bar { width: 100%; max-width: 22px; background: var(--c-accent); border-radius: 3px 3px 0 0; min-height: 2px; opacity: .85; }
+.mini__bar--alt { background: var(--c-accent-dim); }
+.mini__v, .mini__x { font-family: var(--f-mono); font-size: .62rem; color: var(--c-muted); }
+.mini__v { margin-bottom: 2px; }
+.mini__x { margin-top: 4px; }
+.mini__x::before { content: "’"; }
+.rstats__src { font-size: .75rem; color: var(--c-muted); margin: var(--s-4) 0 0; }
+@media (max-width: 600px) {
+  .rstats__tiles { grid-template-columns: repeat(2, 1fr); }
+  .rstats__charts { grid-template-columns: 1fr; }
+}
+.pub__cites { font-family: var(--f-mono); font-size: .72rem; color: var(--c-muted); }
+.pub__cites strong { color: var(--c-accent); font-weight: 500; }
+
+/* ---------- news ---------- */
+.news { list-style: none; padding: 0; margin: var(--s-4) 0 var(--s-6); }
+.news__item { display: grid; grid-template-columns: 5.5rem 1fr; gap: var(--s-3); padding: 6px 0; font-size: .95rem; border-bottom: 1px dashed var(--c-border); }
+.news__item:last-child { border-bottom: none; }
+.news__date { font-family: var(--f-mono); font-size: .78rem; color: var(--c-accent); padding-top: 2px; }
+.news__text { color: var(--c-text); }
+.news__text a { font-size: .85rem; }
+
+/* ---------- selected publications (home) ---------- */
+.fpubs { display: flex; flex-direction: column; gap: var(--s-5); margin-top: var(--s-4); }
+.fpub { display: grid; grid-template-columns: 180px 1fr; gap: var(--s-5); align-items: start; }
+.fpub__thumb { display: flex; align-items: center; justify-content: center; background: #fff; border: 1px solid var(--c-border); border-radius: var(--radius); padding: 6px; height: 112px; overflow: hidden; }
+.fpub__thumb img { max-width: 100%; max-height: 100%; object-fit: contain; margin: 0; }
+.fpub__title { font-family: var(--f-display); font-size: 1.02rem; line-height: 1.3; margin: 0 0 var(--s-1); }
+.fpub__title a { color: var(--c-text); box-shadow: none; }
+.fpub__title a:hover { color: var(--c-accent); }
+.fpub__summary { font-size: .9rem; color: var(--c-muted); margin: var(--s-2) 0; }
+.fpub .pub__links { margin-top: 0; }
+@media (max-width: 600px) {
+  .fpub { grid-template-columns: 1fr; gap: var(--s-2); }
+  .fpub__thumb { height: 140px; }
+}
+
+/* ---------- experience logos ---------- */
+.exp-item__logo { height: 28px; width: auto; min-width: 28px; max-width: 72px; border-radius: 5px; object-fit: contain; background: #fff; border: 1px solid var(--c-border); padding: 1px; vertical-align: middle; margin: 0 -4px 0 0; display: inline-block; }
+.exp-item__logo--initials { display: inline-flex; align-items: center; justify-content: center; font-family: var(--f-mono); font-size: .66rem; font-weight: 600; color: var(--c-muted); background: var(--c-surface); }
+
+/* ---------- awards & service ---------- */
+.recog { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-6); margin-top: var(--s-4); }
+.recog__head { font-family: var(--f-mono); font-size: .78rem; font-weight: 500; color: var(--c-muted); margin: 0 0 var(--s-2); }
+.recog__list { list-style: none; padding: 0; margin: 0; font-size: .92rem; }
+.recog__list li { padding: 4px 0; }
+.recog__year { font-family: var(--f-mono); font-size: .75rem; color: var(--c-accent); margin-right: 6px; }
+.recog__list--plain li::before { content: "·"; color: var(--c-accent); margin-right: 8px; }
+@media (max-width: 600px) { .recog { grid-template-columns: 1fr; gap: var(--s-4); } }

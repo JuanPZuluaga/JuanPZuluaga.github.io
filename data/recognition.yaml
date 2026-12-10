@@ -1,0 +1,18 @@
+# Awards and service shown on the home page (from the long CV).
+awards:
+  - year: "2023"
+    text: "Best Paper Award, Human Factors track, ATM Seminar 2023 (ASR for radar label maintenance)"
+  - year: "2023"
+    text: "Best Student Paper nominee, Interspeech 2023 (CommonAccent)"
+  - year: "2021"
+    text: "2nd and 3rd place, Oriental Language Recognition challenge (OLR 2021), tasks 3 and 4"
+  - year: "2020"
+    text: "1st place, International Create Challenge, HealthTech Award"
+  - year: "2017"
+    text: "Erasmus Mundus scholarship, European Commission (EU4M)"
+service:
+  - "Reviewer, Interspeech 2023–2026"
+  - "Reviewer, ICASSP 2022–2026"
+  - "Reviewer, IEEE/ACM Transactions on Audio, Speech and Language Processing"
+  - "Teaching assistant, Deep Learning (EE-559), EPFL, 2022"
+  - "Keynote, Mexican NLP Summer School 2021"

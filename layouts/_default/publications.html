@@ -21,6 +21,7 @@
   {{ $sorted = $sorted | append . }}
 {{ end }}
 
+{{ partial "research-stats.html" . }}
 <div class="pub-timeline">
 {{ range $sorted }}
   {{ $y := . }}
@@ -37,6 +38,7 @@
       <div class="pub__meta">
         <span class="badge">{{ .venue }}</span>
         <span>{{ .year }}</span>
+        {{ $k := substr (replaceRE "[^a-z0-9]" "" (lower .title)) 0 60 }}{{ with index hugo.Data.citations.per_paper $k }}{{ if gt . 0 }}<span class="pub__cites">· cited by <strong>{{ . }}</strong></span>{{ end }}{{ end }}
         {{ with .note }}<span>· {{ . }}</span>{{ end }}
         {{ with .award }}<span class="pub__award">★ {{ . }}</span>{{ end }}
       </div>
