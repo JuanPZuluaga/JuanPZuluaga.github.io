@@ -229,6 +229,29 @@ a.ext::after {
   padding-bottom: 2px;
 }
 
+/* Narrow screens: the menu wraps below the logo. Let the bar grow to hold both
+   rows (a fixed height let the second row hang below the opaque background,
+   so page text showed through it while scrolling). */
+@media (max-width: 640px) {
+  /* --nav-total: full bar height once the menu wraps (anchor offsets). */
+  :root { --nav-h: 56px; --nav-total: 100px; }
+  .header-nav {
+    height: auto;
+    min-height: var(--nav-h);
+    padding-inline: var(--s-4);
+  }
+  .header-nav .logo { margin-inline: 0; }
+  #menu {
+    width: 100%;
+    margin: 0;
+    justify-content: space-between;
+    line-height: 1;
+    padding-block: 0 var(--s-3);
+    gap: var(--s-3);
+  }
+  #menu li + li { margin-inline-start: 0; }
+}
+
 /* ============================================================
    Home — hero + sections
    ============================================================ */
@@ -1386,7 +1409,7 @@ hr {
 .paper {
   padding: var(--s-7) 0;
   border-top: 1px solid var(--c-border);
-  scroll-margin-top: calc(var(--nav-h) + var(--s-4));
+  scroll-margin-top: calc(var(--nav-total, var(--nav-h)) + var(--s-4));
 }
 .paper:first-child { border-top: none; padding-top: var(--s-4); }
 

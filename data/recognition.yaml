@@ -1,5 +1,7 @@
 # Awards and service shown on the home page (from the long CV).
 awards:
+  - year: "2026"
+    text: "Best Student Paper Award, IEEE SLT 2026 (limits of reference-free speech quality metrics for TTS)"
   - year: "2023"
     text: "Best Paper Award, Human Factors track, ATM Seminar 2023 (ASR for radar label maintenance)"
   - year: "2023"
